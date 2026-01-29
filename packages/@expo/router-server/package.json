@@ -58,7 +58,7 @@
     }
   },
   "devDependencies": {
-    "react-server-dom-webpack": "~19.0.0"
+    "react-server-dom-webpack": "~19.0.4"
   },
   "dependencies": {
     "debug": "^4.3.4"
